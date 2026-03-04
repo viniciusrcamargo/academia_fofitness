@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding-top: 100px;
+    background-color: #fafafa;
+}
+
+/* HEADER */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+header h1 {
+    font-size: 22pt;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+nav ul li {
+    margin: 0 1rem;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffe3b8;
+}
+.hero button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #ff8800;
+    border: none;
+    color: white;
+    font-size: 14pt;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.hero button:hover {
+    background: #cc6d00;
+}
+
+
+
+/* SOBRE */
+.sobre {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* MODALIDADES */
+.modalidades {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #ddd;
+    padding: 20px;
+}
+.modalidades h2 {
+    width: 100%;
+    text-align: center;
+}
+.exercicio {
+    background: white;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    width: 30%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+img {
+    width: 250px;
+    height: 400px;
+    object-fit: cover;
+}
+img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* PLANOS */
+.planos {
+    padding: 40px;
+    text-align: center;
+}
+.tabela-planos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.plano {
+    background: #fff;
+    border: 2px solid #ccc;
+    padding: 20px;
+    width: 28%;
+    border-radius: 10px;
+}
+.plano.destaque {
+    border-color: #ff8800;
+    background: #fff5e6;
+}
+.preco {
+    font-size: 20pt;
+    color: #ff8800;
+}
+
+/* DEPOIMENTOS */
+.depoimentos {
+    background: #f4f4f4;
+    padding: 40px;
+    text-align: center;
+}
+.depoimento {
+    margin: 20px auto;
+    width: 60%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* CONTATO */
+.contato {
+    padding: 40px;
+    text-align: center;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+}
+form input, form textarea {
+    margin: 10px 0;
+    padding: 10px;
+}
+form button {
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+form button:hover {
+    background: #444;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+span {
+    font-weight: 900;
+}
